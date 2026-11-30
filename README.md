@@ -10,14 +10,14 @@ Cybersecurity, emerging technologies and national security research.
 
 ## Research portfolio
 
-| Project | Focus |
-| --- | --- |
-| [AI Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield) | AI security, safety, governance and agentic AI research |
-| [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution) | Cyber attribution frameworks, evidence assessment and research data |
-| [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering) | Threat-informed detection, Sigma rules and threat hunting |
-| [AI Security Tooling](https://github.com/yuval14/AI-Security-Tooling) | Security tools and resources for artificial intelligence |
-| [Managing the Cyber Frontline](https://github.com/yuval14/Managing-the-Cyber-Frontline) | Cyber defense management and leadership |
-| [Military Strategy Books](https://github.com/yuval14/Military-Strategy-Books) | International bibliography of military and strategic thought |
+| Project | Focus | Interactive portal |
+| --- | --- | --- |
+| [AI Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield) | AI security, safety, governance and agentic AI research | [Explore](https://yuval14.github.io/Artificial-Intelligence-Cyber-Shield/explorer.html) |
+| [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution) | Cyber attribution frameworks, evidence assessment and research data | [Explore](https://yuval14.github.io/Cyber-Attribution/explorer.html) |
+| [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering) | Threat-informed detection, Sigma rules and threat hunting | [Explore](https://yuval14.github.io/Cybersecurity-Detection-Engineering/) |
+| [AI Security Tooling](https://github.com/yuval14/AI-Security-Tooling) | Security tools and resources for artificial intelligence | [Explore](https://yuval14.github.io/AI-Security-Tooling/) |
+| [Managing the Cyber Frontline](https://github.com/yuval14/Managing-the-Cyber-Frontline) | Cyber defense management and leadership | [Explore](https://yuval14.github.io/Managing-the-Cyber-Frontline/) |
+| [Military Strategy Books](https://github.com/yuval14/Military-Strategy-Books) | International bibliography of military and strategic thought | [Explore](https://yuval14.github.io/Military-Strategy-Books/) |
 
 ## Research interests
 
