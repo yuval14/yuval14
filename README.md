@@ -6,7 +6,7 @@ Cybersecurity, emerging technologies and national security research.
 
 [GitHub](https://github.com/yuval14) · [ORCID](https://orcid.org/0000-0002-0781-1338) · [LinkedIn](https://www.linkedin.com/in/yuval14/)
 
-[Personal research website](https://yuval14.github.io/) · [Research Portfolio Quality Observatory](https://yuval14.github.io/portfolio-quality.html) · [Repository Security Observatory](https://yuval14.github.io/security-observatory.html)
+[Personal research website](https://yuval14.github.io/) · [Research Intelligence Platform](https://yuval14.github.io/research-intelligence.html) · [Research Portfolio Quality Observatory](https://yuval14.github.io/portfolio-quality.html) · [Repository Security Observatory](https://yuval14.github.io/security-observatory.html)
 
 ## Research portfolio
 
